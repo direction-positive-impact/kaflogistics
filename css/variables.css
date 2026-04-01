@@ -1,0 +1,283 @@
+/* =============================================
+   KAF LOGISTICS — variables.css
+   Thèmes dark/light · Reset · Typographie
+   ============================================= */
+
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;600;700&display=swap');
+
+/* ══════════════════════════════════════════════
+   DESIGN TOKENS
+   ══════════════════════════════════════════════ */
+:root {
+  /* Brand */
+  --gold:       #C9973B;
+  --gold-lt:    #E8B85A;
+  --gold-dk:    #9E7228;
+  --gold-10:    rgba(201,151,59,.10);
+  --gold-20:    rgba(201,151,59,.20);
+  --gold-40:    rgba(201,151,59,.40);
+
+  /* Dark theme (default) */
+  --bg:         #080808;
+  --bg2:        #0F0F0F;
+  --bg3:        #161616;
+  --surface:    #1A1A1A;
+  --surface2:   #222222;
+  --text:       #EEEDE8;
+  --text2:      #A8A8A0;
+  --text3:      #5C5C54;
+  --border:     rgba(201,151,59,.13);
+  --border2:    rgba(255,255,255,.06);
+  --shadow-sm:  0 2px 10px rgba(0,0,0,.5);
+  --shadow-md:  0 8px 32px rgba(0,0,0,.55);
+  --shadow-lg:  0 24px 64px rgba(0,0,0,.65);
+  --shadow-gold:0 8px 28px rgba(201,151,59,.30);
+  --nav-bg:     rgba(8,8,8,.92);
+  --overlay:    rgba(8,8,8,.72);
+
+  /* Typography */
+  --font-serif:  'Cormorant Garamond', Georgia, serif;
+  --font-sans:   'DM Sans', system-ui, sans-serif;
+  --font-arabic: 'Noto Sans Arabic', sans-serif;
+
+  /* Spacing */
+  --nav-h:      72px;
+  --r-sm:       6px;
+  --r-md:       14px;
+  --r-lg:       24px;
+  --r-xl:       36px;
+
+  /* Transitions */
+  --t-fast: .18s ease;
+  --t-med:  .32s ease;
+  --t-slow: .55s ease;
+}
+
+/* ── LIGHT THEME ── */
+[data-theme="light"] {
+  --bg:        #F5F2EB;
+  --bg2:       #EDE9E0;
+  --bg3:       #E4DFD4;
+  --surface:   #FFFFFF;
+  --surface2:  #F0ECE3;
+  --text:      #12110D;
+  --text2:     #48473F;
+  --text3:     #8A8880;
+  --border:    rgba(158,114,40,.18);
+  --border2:   rgba(0,0,0,.07);
+  --shadow-sm: 0 2px 10px rgba(0,0,0,.07);
+  --shadow-md: 0 8px 32px rgba(0,0,0,.09);
+  --shadow-lg: 0 24px 64px rgba(0,0,0,.11);
+  --nav-bg:    rgba(245,242,235,.94);
+  --overlay:   rgba(245,242,235,.80);
+}
+
+/* ══════════════════════════════════════════════
+   RESET & BASE
+   ══════════════════════════════════════════════ */
+*, *::before, *::after {
+  margin: 0; padding: 0;
+  box-sizing: border-box;
+}
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background var(--t-med), color var(--t-med);
+}
+
+/* Arabic RTL */
+[data-lang="ar"] body,
+[data-lang="ar"] * { font-family: var(--font-arabic) !important; }
+[data-lang="ar"] body { direction: rtl; }
+
+img { max-width: 100%; display: block; }
+a   { text-decoration: none; color: inherit; }
+ul,ol { list-style: none; }
+button { cursor: pointer; font-family: inherit; }
+input,textarea,select { font-family: inherit; }
+
+/* ══════════════════════════════════════════════
+   TYPOGRAPHY SCALE
+   ══════════════════════════════════════════════ */
+h1,h2,h3 { font-family: var(--font-serif); line-height: 1.1; font-weight: 600; }
+h1 { font-size: clamp(44px, 6vw, 78px); }
+h2 { font-size: clamp(32px, 4.5vw, 56px); }
+h3 { font-size: clamp(20px, 2.5vw, 28px); }
+h4 { font-size: 14px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); }
+
+p  { color: var(--text2); font-size: 15px; line-height: 1.8; }
+
+em { font-style: italic; color: var(--gold); }
+
+/* ══════════════════════════════════════════════
+   UTILITY CLASSES
+   ══════════════════════════════════════════════ */
+
+/* Section wrapper */
+.section-wrap { padding: 100px 6%; }
+.section-wrap--alt { background: var(--bg2); }
+.section-wrap--dark { background: var(--bg3); }
+
+/* Section header */
+.section-label { /* small uppercase tag above title */
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+.section-label::before {
+  content: '';
+  display: block;
+  width: 28px; height: 1px;
+  background: var(--gold);
+  flex-shrink: 0;
+}
+[data-lang="ar"] .section-label { flex-direction: row-reverse; }
+[data-lang="ar"] .section-label::before { display: none; }
+[data-lang="ar"] .section-label::after {
+  content: '';
+  display: block;
+  width: 28px; height: 1px;
+  background: var(--gold);
+}
+
+/* Divider line */
+.divider {
+  width: 48px; height: 2px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+  margin: 20px 0 28px;
+}
+[data-lang="ar"] .divider { background: linear-gradient(270deg, var(--gold), transparent); }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 30px;
+  border-radius: var(--r-sm);
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  transition: all var(--t-med);
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+  border: none;
+}
+.btn-primary {
+  background: var(--gold);
+  color: #080808;
+}
+.btn-primary::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: var(--gold-lt);
+  transform: translateX(-101%);
+  transition: transform var(--t-med);
+}
+.btn-primary > * { position: relative; z-index: 1; }
+.btn-primary:hover::after  { transform: translateX(0); }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow-gold); }
+
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid var(--gold);
+  color: var(--gold);
+}
+.btn-outline:hover {
+  background: var(--gold-10);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-gold);
+}
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--border2);
+  color: var(--text2);
+}
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+/* Gold bullet list */
+.gold-list { display: flex; flex-direction: column; gap: 12px; }
+.gold-list li {
+  display: flex; align-items: flex-start; gap: 12px;
+  font-size: 14.5px; color: var(--text2); line-height: 1.6;
+}
+.gold-list li::before {
+  content: '';
+  display: block;
+  width: 18px; height: 1.5px;
+  background: var(--gold);
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+[data-lang="ar"] .gold-list li { flex-direction: row-reverse; }
+[data-lang="ar"] .gold-list li::before { display: none; }
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(38px);
+  transition: opacity .72s ease, transform .72s ease;
+}
+.reveal.up    { transform: translateY(38px); }
+.reveal.left  { transform: translateX(-38px); }
+.reveal.right { transform: translateX(38px); }
+.reveal.visible { opacity: 1 !important; transform: none !important; }
+
+/* Scroll-to-top */
+#scroll-top {
+  position: fixed;
+  bottom: 30px; right: 30px; z-index: 900;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #080808;
+  border: none;
+  font-size: 17px;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  box-shadow: var(--shadow-gold);
+  transition: all var(--t-med);
+}
+#scroll-top.visible { opacity: 1; pointer-events: all; }
+#scroll-top:hover { transform: translateY(-3px); }
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 30px; left: 50%;
+  transform: translateX(-50%) translateY(16px);
+  padding: 13px 28px;
+  border-radius: 30px;
+  font-size: 13px; font-weight: 700; letter-spacing: .5px;
+  opacity: 0; pointer-events: none;
+  transition: all .4s ease; z-index: 9999;
+  white-space: nowrap;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+.toast.ok  { background: var(--gold); color: #080808; }
+.toast.err { background: #c0392b; color: #fff; }
+
+/* Responsive base */
+@media (max-width: 768px) {
+  .section-wrap { padding: 70px 5%; }
+  h1 { font-size: clamp(36px, 9vw, 52px); }
+  h2 { font-size: clamp(26px, 7vw, 40px); }
+}
+@media (max-width: 480px) {
+  .section-wrap { padding: 56px 4%; }
+}

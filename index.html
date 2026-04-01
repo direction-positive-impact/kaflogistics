@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark" data-lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KAF Logistics SARL – Commerce international, agro-industrie et services en Afrique francophone. Gomme arabique, arachide, sésame, chébé. N'Djaména, Tchad.">
+  <meta name="keywords" content="KAF Logistics, négoce international, gomme arabique, arachide, sésame, chébé, Tchad, Afrique, agro-industrie, RSE, AL ZOURA">
+  <meta property="og:title" content="KAF LOGISTICS SARL – Votre partenaire en Afrique">
+  <meta property="og:description" content="Commerce, agro-industrie et services en Afrique francophone. Traçabilité · Fiabilité · Engagement RSE.">
+  <meta property="og:type" content="website">
+  <title>KAF LOGISTICS SARL – Commerce, Agro-Industrie & Services · N'Djaména</title>
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <style>
+    /* Styles additionnels pour le logo et les corrections */
+    .hero-eyebrow .since-badge {
+      background: rgba(201, 151, 59, 0.2);
+      padding: 4px 12px;
+      border-radius: 40px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-left: 12px;
+    }
+    
+    .nav-logo img {
+      height: 48px;
+      width: auto;
+      border-radius: 8px;
+    }
+    
+    @media (max-width: 768px) {
+      .nav-logo img {
+        height: 40px;
+      }
+    }
+    
+    .footer-brand .nav-logo img {
+      height: 48px;
+    }
+    
+    .contact-info-val a {
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    
+    .contact-info-val a:hover {
+      color: var(--gold);
+    }
+    
+    /* Style pour le bouton WhatsApp flottant */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50px;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+      transition: all 0.3s ease;
+      font-size: 16px;
+    }
+    
+    .whatsapp-float:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+      color: white;
+    }
+    
+    .whatsapp-float svg {
+      width: 24px;
+      height: 24px;
+    }
+    
+    @media (max-width: 768px) {
+      .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+        font-size: 14px;
+      }
+      .whatsapp-float svg {
+        width: 20px;
+        height: 20px;
+      }
+    }
+    
+    /* Style pour le logo AL ZOURA dans la section RSE */
+    .zoura-partner {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    
+    .zoura-logo {
+      max-width: 120px;
+      height: auto;
+      border-radius: 12px;
+      background: white;
+      padding: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .zoura-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold);
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 10px;
+      transition: gap 0.3s ease;
+    }
+    
+    .zoura-link:hover {
+      gap: 12px;
+      color: var(--gold-light);
+    }
+    
+    .zoura-link svg {
+      width: 20px;
+      height: 20px;
+    }
+    
+    /* Ajustement du block AL ZOURA */
+    .zoura-block {
+      background: linear-gradient(135deg, rgba(201, 151, 59, 0.1) 0%, rgba(0,0,0,0.2) 100%);
+      border-radius: 28px;
+      padding: 32px;
+      margin-top: 48px;
+    }
+    
+    @media (max-width: 768px) {
+      .zoura-block {
+        padding: 24px;
+      }
+      .zoura-partner {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+    
+    /* Style pour le bouton contact dans la section RSE */
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: white;
+      border: none;
+      margin-top: 20px;
+    }
+    
+    .btn-whatsapp:hover {
+      background-color: #128C7E;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════
+     WHATSAPP FLOATING BUTTON
+     ════════════════════════════════════════════ -->
+<a href="https://wa.me/23566271103?text=Bonjour%20KAF%20Logistics%2C%20je%20souhaite%20obtenir%20plus%20d%27informations%20sur%20vos%20services." 
+   class="whatsapp-float" 
+   target="_blank" 
+   rel="noopener noreferrer"
+   aria-label="Contactez-nous sur WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor">
+    <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.1 13.9 10.9-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+  </svg>
+  WhatsApp
+</a>
+
+<!-- ════════════════════════════════════════════
+     NAVBAR
+     ════════════════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <!-- Logo local - images/logo.jpeg -->
+    <img src="images/logo.png" alt="KAF Logistics Logo" class="logo-icon" style="height:48px; width:auto; border-radius:8px;">
+    <div class="logo-text">
+      <span class="logo-name">KAF Logistics</span>
+      <span class="logo-tagline">Commerce · Agro · Services</span>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#hero"       data-i18n="nav_home">Accueil</a></li>
+    <li><a href="#about"      data-i18n="nav_about">À Propos</a></li>
+    <li><a href="#activities" data-i18n="nav_activities">Nos Activités</a></li>
+    <li><a href="#rse"        data-i18n="nav_rse">RSE</a></li>
+    <li><a href="#why"        data-i18n="nav_why">Pourquoi Nous</a></li>
+    <li><a href="#contact"    data-i18n="nav_contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-controls">
+    <button class="lang-btn active" data-lang="fr" onclick="setLang('fr')">FR</button>
+    <button class="lang-btn"        data-lang="en" onclick="setLang('en')">EN</button>
+    <button class="lang-btn"        data-lang="ar" onclick="setLang('ar')">ع</button>
+    <button class="theme-btn" id="theme-btn" onclick="toggleTheme()" aria-label="Thème">🌙</button>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#hero"       onclick="closeMobileNav()" data-i18n="nav_home">Accueil</a>
+  <a href="#about"      onclick="closeMobileNav()" data-i18n="nav_about">À Propos</a>
+  <a href="#activities" onclick="closeMobileNav()" data-i18n="nav_activities">Nos Activités</a>
+  <a href="#rse"        onclick="closeMobileNav()" data-i18n="nav_rse">RSE</a>
+  <a href="#why"        onclick="closeMobileNav()" data-i18n="nav_why">Pourquoi Nous</a>
+  <a href="#contact"    onclick="closeMobileNav()" data-i18n="nav_contact">Contact</a>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     PAGE 1 — ACCUEIL (HERO)
+     ════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-slideshow"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="pulse-dot"></div>
+      <span data-i18n="hero_eyebrow">N'Djaména · Tchad</span>
+      <span class="since-badge">✨ Depuis janvier 2017</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="hero-title-main" data-i18n="hero_title1">KAF Logistics SARL</span>
+    </h1>
+    <span class="hero-title-accent" data-i18n="hero_title2">Votre partenaire de confiance</span>
+
+    <p class="hero-desc" data-i18n="hero_desc">
+      Nous connectons les marchés, valorisons les ressources locales et apportons une expertise opérationnelle au cœur de vos projets — avec responsabilité, traçabilité et engagement durable.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#activities" class="btn btn-primary">
+        <span data-i18n="hero_cta1">Découvrir nos activités</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a href="#contact" class="btn btn-outline">
+        <span data-i18n="hero_cta2">Nous contacter</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- Slider controls -->
+  <div class="slide-arrows">
+    <button class="slide-arrow" onclick="prevSlide()" aria-label="Précédent">&#8249;</button>
+    <button class="slide-arrow" onclick="nextSlide()" aria-label="Suivant">&#8250;</button>
+  </div>
+  <div class="slide-dots" role="tablist"></div>
+  <div class="slide-caption">
+    <div class="slide-caption-label"></div>
+    <div class="slide-caption-title"></div>
+  </div>
+
+  <!-- RSE Ticker -->
+  <div class="rse-banner" aria-hidden="true">
+    <div class="rse-track">
+      <div class="rse-item"><span data-i18n="rse_band">Entreprendre avec impact · Performance économique · Responsabilité sociale · Traçabilité des filières</span><span class="rse-sep">◆</span></div>
+      <div class="rse-item"><span data-i18n="rse_band">Entreprendre avec impact · Performance économique · Responsabilité sociale · Traçabilité des filières</span><span class="rse-sep">◆</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Stats bar -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <span class="stat-num" data-count="6" data-suffix="+" data-i18n="stat1_n">6+</span>
+    <span class="stat-lbl" data-i18n="stat1_l">Secteurs d'activité</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num" data-i18n="stat2_n">Janv. 2017</span>
+    <span class="stat-lbl" data-i18n="stat2_l">Création à N'Djaména</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num" data-i18n="stat3_n">AL ZOURA</span>
+    <span class="stat-lbl" data-i18n="stat3_l">Coopérative partenaire</span>
+  </div>
+  <div class="stat-item">
+    <span class="stat-num" data-i18n="stat4_n">24/7</span>
+    <span class="stat-lbl" data-i18n="stat4_l">Disponibilité terrain</span>
+  </div>
+</div>
+
+
+<!-- ════════════════════════════════════════════
+     PAGE 2 — À PROPOS
+     ════════════════════════════════════════════ -->
+<section id="about" class="section-wrap section-wrap--alt">
+  <div class="about-grid">
+
+    <!-- Visual -->
+    <div class="about-visual reveal left">
+      <div class="about-img-wrap">
+        <img src="images/logo.png" alt="KAF Logistics SARL" style="width:100%; height:100%; object-fit:cover; border-radius: 24px;">
+      </div>
+      <div class="about-frame-deco"></div>
+      <div class="about-badge">
+        <span class="about-badge-num" data-i18n="about_badge_n">Depuis 2017</span>
+        <span class="about-badge-txt" data-i18n="about_badge_t">8 ans d'expérience</span>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="reveal right">
+      <div class="section-label" data-i18n="about_label">Qui Sommes-Nous</div>
+      <h2 data-i18n="about_title">Une entreprise ancrée dans les réalités du terrain</h2>
+      <div class="divider"></div>
+      <p data-i18n="about_p1">KAF Logistics SARL est une société à responsabilité limitée créée en janvier 2017, spécialisée dans le commerce et le négoce international, la transformation et la commercialisation de produits agricoles et d'élevage, ainsi que la prestation de services aux entreprises et institutions.</p>
+      <p style="margin-top:14px" data-i18n="about_p2">Ancrée en Afrique francophone, elle s'appuie sur une connaissance approfondie des marchés locaux et des filières agricoles pour offrir des solutions concrètes, fiables et adaptées.</p>
+
+      <!-- Valeurs -->
+      <h4 style="margin-top:28px;margin-bottom:14px" data-i18n="about_values_label">Nos Valeurs</h4>
+      <div class="about-values">
+        <span class="value-tag" data-i18n="val1">Intégrité</span>
+        <span class="value-tag" data-i18n="val2">Réactivité</span>
+        <span class="value-tag" data-i18n="val3">Responsabilité</span>
+        <span class="value-tag" data-i18n="val4">Proximité</span>
+        <span class="value-tag" data-i18n="val5">Excellence</span>
+        <span class="value-tag" data-i18n="val6">Traçabilité</span>
+      </div>
+
+      <!-- Mission / Vision -->
+      <div class="mv-cards">
+        <div class="mv-card">
+          <div class="mv-card-icon">🎯</div>
+          <div class="mv-card-title" data-i18n="mission_label">Notre Mission</div>
+          <p data-i18n="mission_text">Faciliter les échanges commerciaux, créer de la valeur ajoutée sur les filières agricoles et accompagner nos partenaires dans leur développement.</p>
+        </div>
+        <div class="mv-card">
+          <div class="mv-card-icon">🔭</div>
+          <div class="mv-card-title" data-i18n="vision_label">Notre Vision</div>
+          <p data-i18n="vision_text">Être un acteur de référence en Afrique francophone, reconnu pour son expertise terrain, sa fiabilité et son engagement durable.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     PAGE 3 — NOS ACTIVITÉS
+     ════════════════════════════════════════════ -->
+<section id="activities" class="section-wrap">
+  <div class="reveal" style="max-width:700px">
+    <div class="section-label" data-i18n="act_label">Nos Activités</div>
+    <h2 data-i18n="act_title">Trois pôles métiers, une expertise complète</h2>
+    <div class="divider"></div>
+  </div>
+
+  <!-- Tabs -->
+  <div class="act-tabs reveal">
+    <button class="act-tab active" data-tab="commerce" data-i18n="act_tab1">Commerce &amp; Négoce</button>
+    <button class="act-tab"        data-tab="agro"     data-i18n="act_tab2">Agro-Industrie</button>
+    <button class="act-tab"        data-tab="services" data-i18n="act_tab3">Prestation de Services</button>
+  </div>
+
+  <!-- Panel 1 : Commerce -->
+  <div class="act-panel active" id="panel-commerce">
+    <div class="act-panel-inner">
+      <div class="act-img-wrap">
+        <img src="images/acmi-commerce-negoce.jpg" alt="Commerce international" loading="lazy">
+        <div class="act-img-overlay">
+          <span class="act-img-badge">🌍 <span data-i18n="act1_badge">Commerce International</span></span>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="act1_h">Commerce &amp; Négoce International</h3>
+        <div class="divider"></div>
+        <p data-i18n="act1_p">KAF Logistics SARL intervient dans l'import-export de marchandises et assure la représentation d'entreprises étrangères sur les marchés africains. Nous gérons les flux commerciaux de bout en bout, avec un suivi rigoureux et transparent à chaque étape.</p>
+        <ul class="gold-list" style="margin-top:22px">
+          <li data-i18n="act1_li1">Import / export de produits et marchandises</li>
+          <li data-i18n="act1_li2">Représentation commerciale de marques et entreprises</li>
+          <li data-i18n="act1_li3">Développement de marchés en Afrique francophone</li>
+          <li data-i18n="act1_li4">Traçabilité et transparence des flux commerciaux</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="margin-top:28px">
+          <span data-i18n="nav_contact">Contact</span> →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 2 : Agro -->
+  <div class="act-panel" id="panel-agro">
+    <div class="act-panel-inner reverse">
+      <div class="act-img-wrap">
+        <img src="images/Commercialisation-des-produits-agricoles.jpeg" alt="Produits agricoles" loading="lazy">
+        <div class="act-img-overlay">
+          <span class="act-img-badge">🌾 <span data-i18n="act2_badge">Agro-Industrie</span></span>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="act2_h">Transformation &amp; Commercialisation de Produits Agricoles</h3>
+        <div class="divider"></div>
+        <p data-i18n="act2_p">Nous valorisons les productions locales en assurant leur transformation et leur mise sur le marché, en garantissant la traçabilité des produits de la source jusqu'au consommateur final.</p>
+
+        <!-- Products table -->
+        <table class="products-table" style="margin:20px 0">
+          <thead>
+            <tr>
+              <th data-i18n="act2_prod_th1">Produit</th>
+              <th data-i18n="act2_prod_th2">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="prod-name" data-i18n="prod1_name">🌵 Gomme arabique</span></td>
+              <td data-i18n="prod1_desc">Résine naturelle issue des acacias, destinée aux industries alimentaire, pharmaceutique et cosmétique</td>
+            </tr>
+            <tr>
+              <td><span class="prod-name" data-i18n="prod2_name">🥜 Arachide</span></td>
+              <td data-i18n="prod2_desc">Commercialisée en coques, décortiquée ou transformée, pour les marchés locaux et à l'export</td>
+            </tr>
+            <tr>
+              <td><span class="prod-name" data-i18n="prod3_name">🌿 Sésame</span></td>
+              <td data-i18n="prod3_desc">Graine oléagineuse de qualité, tracée depuis les exploitations producteurs jusqu'aux acheteurs finaux</td>
+            </tr>
+            <tr>
+              <td><span class="prod-name" data-i18n="prod4_name">💆 Chébé</span></td>
+              <td data-i18n="prod4_desc">Poudre végétale traditionnelle issue du Sahel, à forte valeur ajoutée sur les marchés cosmétiques internationaux</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <ul class="gold-list">
+          <li data-i18n="act2_li1">Transformation de produits agricoles et d'élevage</li>
+          <li data-i18n="act2_li2">Commercialisation locale, régionale et internationale</li>
+          <li data-i18n="act2_li3">Appui aux filières agro-industrielles</li>
+          <li data-i18n="act2_li4">Traçabilité de l'origine à la livraison</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 3 : Services -->
+  <div class="act-panel" id="panel-services">
+    <div class="act-panel-inner">
+      <div class="act-img-wrap">
+        <img src="images/prestation.jpg" alt="Services aux entreprises" loading="lazy">
+        <div class="act-img-overlay">
+          <span class="act-img-badge">🤝 <span data-i18n="act3_badge">Services</span></span>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="act3_h">Prestation de Services</h3>
+        <div class="divider"></div>
+        <p data-i18n="act3_p">KAF Logistics SARL propose une gamme complète de services aux entreprises, ONG et institutions publiques, mobilisant une expertise terrain au service de vos projets et opérations.</p>
+        <div class="services-sub-grid" style="margin-top:24px">
+          <div class="service-sub-card">
+            <div class="service-sub-icon">🔧</div>
+            <div class="service-sub-title" data-i18n="svc1_t">Assistance Technique</div>
+            <div class="service-sub-desc"  data-i18n="svc1_d">Conseil, expertise et appui à la mise en œuvre de projets opérationnels</div>
+          </div>
+          <div class="service-sub-card">
+            <div class="service-sub-icon">👥</div>
+            <div class="service-sub-title" data-i18n="svc2_t">Mise à Disposition Personnel</div>
+            <div class="service-sub-desc"  data-i18n="svc2_d">Ressources humaines qualifiées pour missions ponctuelles ou durables</div>
+          </div>
+          <div class="service-sub-card">
+            <div class="service-sub-icon">⚙️</div>
+            <div class="service-sub-title" data-i18n="svc3_t">Accompagnement Opérationnel</div>
+            <div class="service-sub-desc"  data-i18n="svc3_d">Soutien logistique et organisationnel sur le terrain</div>
+          </div>
+          <div class="service-sub-card">
+            <div class="service-sub-icon">🎪</div>
+            <div class="service-sub-title" data-i18n="svc4_t">Événementiel &amp; Communication</div>
+            <div class="service-sub-desc"  data-i18n="svc4_d">Organisation, animation, accueil, création et décoration d'événements</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     PAGE 4 — RSE
+     ════════════════════════════════════════════ -->
+<section id="rse" class="section-wrap section-wrap--alt">
+
+  <div class="rse-intro reveal">
+    <div class="section-label" style="justify-content:center" data-i18n="rse_label">Notre Engagement</div>
+    <h2 data-i18n="rse_title" style="text-align:center">Entreprendre autrement, pour un impact durable</h2>
+    <div class="divider" style="margin:20px auto 28px"></div>
+    <p data-i18n="rse_intro">Chez KAF Logistics SARL, la responsabilité sociétale n'est pas un accessoire de communication — c'est une conviction ancrée dans notre façon de travailler. En Afrique francophone, où les enjeux humains, agricoles et environnementaux sont particulièrement intenses, nous estimons que chaque décision d'affaires a des répercussions sur les communautés et les écosystèmes.</p>
+  </div>
+
+  <!-- 4 pillars -->
+  <div class="rse-pillars">
+    <div class="rse-card reveal">
+      <span class="rse-card-icon">👥</span>
+      <h3 data-i18n="rse1_title">Engagement Social</h3>
+      <p data-i18n="rse1_p">Nous privilégions le recrutement et la formation de talents locaux, garantissons des conditions de travail équitables et promouvons la diversité et l'inclusion au sein de nos équipes.</p>
+    </div>
+    <div class="rse-card reveal">
+      <span class="rse-card-icon">🌿</span>
+      <h3 data-i18n="rse2_title">Engagement Environnemental</h3>
+      <p data-i18n="rse2_p">Nous soutenons des pratiques respectueuses des sols, de l'eau et de la biodiversité, optimisons nos opérations pour réduire notre empreinte carbone et encourageons nos partenaires vers des démarches durables.</p>
+    </div>
+    <div class="rse-card reveal">
+      <span class="rse-card-icon">🔍</span>
+      <h3 data-i18n="rse3_title">Traçabilité &amp; Transparence</h3>
+      <p data-i18n="rse3_p">Chaque produit peut être suivi à chaque étape. Cette exigence protège nos clients, valorise les producteurs et garantit la conformité aux standards internationaux.</p>
+    </div>
+    <div class="rse-card reveal">
+      <span class="rse-card-icon">⚖️</span>
+      <h3 data-i18n="rse4_title">Éthique &amp; Gouvernance</h3>
+      <p data-i18n="rse4_p">Nous conduisons nos affaires avec transparence et intégrité, en respectant les législations locales et les normes internationales, dans un dialogue ouvert avec toutes nos parties prenantes.</p>
+    </div>
+  </div>
+
+  <!-- AL ZOURA highlight avec logo et lien -->
+  <div class="zoura-block reveal">
+    <div class="zoura-partner">
+      <div>
+        <div class="zoura-label" data-i18n="zoura_label">Partenariat Stratégique</div>
+        <h2 class="zoura-title">
+          <span data-i18n="zoura_title">Coopérative</span><br>
+          <em data-i18n="zoura_accent">AL ZOURA</em>
+        </h2>
+        <p class="zoura-sub" data-i18n="zoura_sub">Un partenariat direct avec les producteurs locaux pour une filière équitable, traçable et durable.</p>
+        <a href="https://www.alzoura.org/" target="_blank" rel="noopener noreferrer" class="zoura-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="currentColor">
+            <path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.4 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32H320zM80 32C35.8 32 0 67.8 0 112V432c0 44.2 35.8 80 80 80H400c44.2 0 80-35.8 80-80V320c0-17.7-14.3-32-32-32s-32 14.3-32 32V432c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V112c0-8.8 7.2-16 16-16H192c17.7 0 32-14.3 32-32s-14.3-32-32-32H80z"/>
+          </svg>
+          Visiter le site AL ZOURA →
+        </a>
+      </div>
+      <!-- Logo AL ZOURA -->
+      <div>
+        <img src="images/logo.jpg" alt="AL ZOURA Coopérative" class="zoura-logo" onerror="this.src='https://placehold.co/120x120/e8b86b/white?text=AL+ZOURA'">
+      </div>
+    </div>
+    <ul class="gold-list">
+      <li data-i18n="zoura_li1">Approvisionnement direct, sans intermédiaires inutiles</li>
+      <li data-i18n="zoura_li2">Prix équitables et stables pour les membres de la coopérative</li>
+      <li data-i18n="zoura_li3">Traçabilité complète de l'exploitation jusqu'aux marchés finaux</li>
+      <li data-i18n="zoura_li4">Renforcement des capacités organisationnelles et techniques des producteurs</li>
+      <li data-i18n="zoura_li5">Amélioration concrète des conditions de vie des communautés rurales</li>
+    </ul>
+    <a href="https://wa.me/23566271103?text=Bonjour%2C%20je%20souhaite%20en%20savoir%20plus%20sur%20votre%20partenariat%20avec%20AL%20ZOURA" 
+       class="btn btn-primary btn-whatsapp" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       style="display: inline-flex; align-items: center; gap: 10px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" style="width: 20px; height: 20px;">
+        <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zM223.9 413.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zM325 293.3c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.1 13.9 10.9-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+      </svg>
+      Contactez-nous pour en savoir plus sur AL ZOURA
+    </a>
+  </div>
+
+  <!-- Traceability steps -->
+  <div class="trace-bar reveal">
+    <h4 data-i18n="trace_label">Traçabilité de la Filière</h4>
+    <div class="trace-steps">
+      <div class="trace-step">
+        <div class="trace-dot">🌱</div>
+        <div class="trace-lbl" data-i18n="trace_t1">Producteur</div>
+      </div>
+      <div class="trace-step">
+        <div class="trace-dot">📦</div>
+        <div class="trace-lbl" data-i18n="trace_t2">Collecte</div>
+      </div>
+      <div class="trace-step">
+        <div class="trace-dot">⚙️</div>
+        <div class="trace-lbl" data-i18n="trace_t3">Transformation</div>
+      </div>
+      <div class="trace-step">
+        <div class="trace-dot">✅</div>
+        <div class="trace-lbl" data-i18n="trace_t4">Contrôle</div>
+      </div>
+      <div class="trace-step">
+        <div class="trace-dot">🌍</div>
+        <div class="trace-lbl" data-i18n="trace_t5">Exportation</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     PAGE 5 — POURQUOI NOUS CHOISIR
+     ════════════════════════════════════════════ -->
+<section id="why" class="section-wrap">
+  <div class="reveal" style="max-width:640px">
+    <div class="section-label" data-i18n="why_label">Pourquoi Nous Choisir</div>
+    <h2 data-i18n="why_title">Des raisons concrètes de nous faire confiance</h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card">
+      <span class="why-icon">🌍</span>
+      <div class="why-title" data-i18n="why1_t">Expertise locale</div>
+      <div class="why-desc"  data-i18n="why1_d">Connaissance fine des marchés d'Afrique francophone</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🔄</span>
+      <div class="why-title" data-i18n="why2_t">Polyvalence</div>
+      <div class="why-desc"  data-i18n="why2_d">Un interlocuteur unique pour des besoins variés</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">⚡</span>
+      <div class="why-title" data-i18n="why3_t">Réactivité</div>
+      <div class="why-desc"  data-i18n="why3_d">Des équipes mobilisables rapidement sur le terrain</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🏅</span>
+      <div class="why-title" data-i18n="why4_t">Fiabilité</div>
+      <div class="why-desc"  data-i18n="why4_d">Respect des engagements et qualité de service</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🌐</span>
+      <div class="why-title" data-i18n="why5_t">Réseau solide</div>
+      <div class="why-desc"  data-i18n="why5_d">Partenariats solides en Afrique et à l'international</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🌱</span>
+      <div class="why-title" data-i18n="why6_t">Responsabilité RSE</div>
+      <div class="why-desc"  data-i18n="why6_d">Une entreprise engagée, soucieuse de son impact</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🔍</span>
+      <div class="why-title" data-i18n="why7_t">Traçabilité</div>
+      <div class="why-desc"  data-i18n="why7_d">Suivi rigoureux des produits et flux à chaque étape</div>
+    </div>
+    <div class="why-card">
+      <span class="why-icon">🤲</span>
+      <div class="why-title" data-i18n="why8_t">Ancrage local</div>
+      <div class="why-desc"  data-i18n="why8_d">Partenariat direct avec la coopérative AL ZOURA</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     PAGE 6 — CONTACT
+     ════════════════════════════════════════════ -->
+<section id="contact" class="section-wrap section-wrap--alt">
+  <div class="reveal">
+    <div class="section-label" data-i18n="contact_label">Travaillons Ensemble</div>
+    <h2 data-i18n="contact_title">Votre projet mérite une réponse personnalisée</h2>
+    <div class="divider"></div>
+    <p style="max-width:520px" data-i18n="contact_intro">Vous avez un projet, une demande de partenariat ou souhaitez en savoir plus ? Notre équipe est à votre écoute.</p>
+  </div>
+
+  <div class="contact-layout">
+
+    <!-- Info -->
+    <div class="contact-info-block reveal left">
+      <div class="contact-info-item">
+        <div class="contact-info-icon">📍</div>
+        <div>
+          <div class="contact-info-lbl" data-i18n="c_addr_l">Adresse</div>
+          <div class="contact-info-val">Quartier Djambalbarh<br>N'Djaména, Tchad</div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">📞</div>
+        <div>
+          <div class="contact-info-lbl" data-i18n="c_phone_l">Téléphone</div>
+          <div class="contact-info-val">
+            <a href="tel:+23566271103">+235 66 27 11 03</a> / <a href="tel:+23599905512">+235 99 90 55 12</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">💬</div>
+        <div>
+          <div class="contact-info-lbl">WhatsApp</div>
+          <div class="contact-info-val">
+            <a href="https://wa.me/23566271103?text=Bonjour%20KAF%20Logistics" target="_blank" rel="noopener noreferrer">+235 66 27 11 03</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">✉️</div>
+        <div>
+          <div class="contact-info-lbl" data-i18n="c_email_l">Email</div>
+          <div class="contact-info-val"><a href="mailto:akarambe@kaflogistics.com">akarambe@kaflogistics.com</a></div>
+        </div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-icon">🕐</div>
+        <div>
+          <div class="contact-info-lbl" data-i18n="c_hours_l">Horaires</div>
+          <div class="contact-info-val" data-i18n="c_hours_v">Lun – Sam : 07h00 – 18h00</div>
+        </div>
+      </div>
+
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15604.144695611127!2d15.028395548808895!3d12.109676160111176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x111961f93412c11d%3A0xa89bb7502c4d1dc9!2sDJAMBEL%20BAHR%2C%20N&#39;Djamena!5e0!3m2!1sfr!2std!4v1774536168377!5m2!1sfr!2std"
+          allowfullscreen="" loading="lazy" title="KAF LOGISTICS – N'Djaména"></iframe>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <div class="contact-form-wrap reveal right">
+      <form id="contact-form" novalidate>
+
+        <!-- Honeypot anti-spam -->
+        <div class="hp-field" aria-hidden="true">
+          <input type="text" name="website" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label required" for="f-name" data-i18n="f_name">Nom complet</label>
+            <input class="form-input" type="text" id="f-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-company" data-i18n="f_company">Société</label>
+            <input class="form-input" type="text" id="f-company" name="company" autocomplete="organization">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label required" for="f-email" data-i18n="f_email">Email</label>
+            <input class="form-input" type="email" id="f-email" name="email" autocomplete="email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="f-phone" data-i18n="f_phone">Téléphone</label>
+            <input class="form-input" type="tel" id="f-phone" name="phone" autocomplete="tel">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="f-subject" data-i18n="f_subject">Objet</label>
+          <select class="form-select" id="f-subject" name="subject">
+            <option value="" data-i18n-opt="subj1">Demande de partenariat</option>
+            <option value="Commerce & Négoce"      data-i18n-opt="subj2">Commerce &amp; Négoce</option>
+            <option value="Produits agricoles"     data-i18n-opt="subj3">Produits agricoles</option>
+            <option value="Prestation de services" data-i18n-opt="subj4">Prestation de services</option>
+            <option value="RSE & Coopérative"      data-i18n-opt="subj5">RSE &amp; Coopérative</option>
+            <option value="Autre"                  data-i18n-opt="subj6">Autre</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label required" for="f-msg" data-i18n="f_msg">Message</label>
+          <textarea class="form-textarea" id="f-msg" name="message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit" id="btn-submit">
+          <span data-i18n="f_send">Envoyer le message</span>
+        </button>
+
+        <div id="form-feedback" class="form-feedback" role="alert"></div>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ════════════════════════════════════════════
+     FOOTER
+     ════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#hero" class="nav-logo" style="margin-bottom:6px">
+        <img src="images/logo.png" alt="KAF Logistics Logo" style="height:48px; width:auto; border-radius:8px; margin-right:12px;">
+        <div class="logo-text">
+          <span class="logo-name">KAF Logistics</span>
+          <span class="logo-tagline">SARL</span>
+        </div>
+      </a>
+      <p data-i18n="footer_desc">Commerce, agro-industrie et services en Afrique francophone — avec intégrité, traçabilité et engagement durable.</p>
+      <div style="margin-top: 16px;">
+        <a href="https://wa.me/23566271103" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; color: #25D366; text-decoration: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor" style="width: 20px; height: 20px;">
+            <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zM223.9 413.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zM325 293.3c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.1 13.9 10.9-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
+          </svg>
+          Nous contacter sur WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer_nav">Navigation</h4>
+      <ul>
+        <li><a href="#hero"       data-i18n="nav_home">Accueil</a></li>
+        <li><a href="#about"      data-i18n="nav_about">À Propos</a></li>
+        <li><a href="#activities" data-i18n="nav_activities">Nos Activités</a></li>
+        <li><a href="#rse"        data-i18n="nav_rse">RSE</a></li>
+        <li><a href="#why"        data-i18n="nav_why">Pourquoi Nous</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer_act">Activités</h4>
+      <ul>
+        <li><a href="#activities" data-i18n="act_tab1">Commerce &amp; Négoce</a></li>
+        <li><a href="#activities" data-i18n="act_tab2">Agro-Industrie</a></li>
+        <li><a href="#activities" data-i18n="act_tab3">Prestation de Services</a></li>
+        <li><a href="#rse">AL ZOURA</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-i18n="footer_contact">Contact</h4>
+      <ul>
+        <li><a href="tel:+23566271103">+235 66 27 11 03</a></li>
+        <li><a href="tel:+23599905512">+235 99 90 55 12</a></li>
+        <li><a href="https://wa.me/23566271103" target="_blank">WhatsApp: +235 66 27 11 03</a></li>
+        <li><a href="mailto:akarambe@kaflogistics.com">akarambe@kaflogistics.com</a></li>
+        <li><a href="#contact">Quartier Djambalbarh, N'Djaména, Tchad</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 <strong>KAF LOGISTICS SARL</strong>. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+    <p data-i18n="footer_made">Engagés pour l'Afrique 🌍 | Partenaire de <strong>AL ZOURA</strong></p>
+  </div>
+</footer>
+
+<!-- Utilities -->
+<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Retour en haut">↑</button>
+<div class="toast" id="toast"></div>
+
+<!-- Scripts -->
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+
+<!-- Script pour le slider avec les images locales -->
+<script>
+  // Configuration du slider avec les images locales
+  const slidesData = [
+    { url: 'images/slide1.jpg', accent: '#D4A843', icon: '🚛', captionKey: 'slide1', title: 'Commerce International' },
+    { url: 'images/slide2.jpg', accent: '#C8943A', icon: '🏗️', captionKey: 'slide2', title: 'Logistique & Transport' },
+    { url: 'images/gomme.jpeg', accent: '#B8854A', icon: '🌿', captionKey: 'slide3', title: 'Gomme Arabique' },
+    { url: 'images/arachide.jpeg', accent: '#C9903A', icon: '🥜', captionKey: 'slide4', title: 'Arachide de qualité' },
+    { url: 'images/sesame.jpeg', accent: '#D4A843', icon: '🌾', captionKey: 'slide5', title: 'Sésame Premium' },
+    { url: 'images/slide3.jpg', accent: '#A87E2A', icon: '🌍', captionKey: 'slide6', title: 'Présence Internationale' },
+    { url: 'images/slide4.jpg', accent: '#C08030', icon: '🧹', captionKey: 'slide7', title: 'Services de Qualité' },
+    { url: 'images/slide5.jpg', accent: '#B89040', icon: '🌱', captionKey: 'slide8', title: 'Agriculture Durable' }
+  ];
+  
+  // Initialiser le slider si les fonctions existent dans main.js
+  if (typeof initSlider === 'function') {
+    initSlider(slidesData);
+  } else {
+    console.log('Slider initialization will be handled by main.js');
+  }
+</script>
+
+</body>
+</html>
